@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Paraíso</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f6f8;
+            color: #333;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .topo {
+            position: relative;
+            background: linear-gradient(135deg, rgb(96, 153, 179), rgb(28, 64, 132));
+            color: #fff;
+            text-align: center;
+            padding: 60px 20px 40px;
+        }
+
+        .logo-topo {
+            position: absolute;
+            left: 20px;
+            top: 20px;
+            width: 110px;
+        }
+
+        .sair {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+        }
+
+        .sair a {
+            text-decoration: none;
+            background: white;
+            color: #1e3c72;
+            padding: 10px 18px;
+            border-radius: 8px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .sair a:hover {
+            background-color: #ffe8be;
+            color: white;
+        }
+
+        .topo h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        .topo p {
+            font-size: 1rem;
+        }
+
+        .conteudo {
+            padding: 30px 0;
+        }
+
+        .destaque {
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.08);
+            text-align: center;
+        }
+
+        .destaque h2 {
+            color: #1e3c72;
+            margin: 20px 0;
+        }
+
+        .destaque p {
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .mapa {
+            position: relative;
+            width: 100%;
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+            border-radius: 10px;
+        }
+
+        .mapa iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: 0;
+        }
+
+        @media (max-width: 600px) {
+
+            .logo-topo {
+                width: 80px;
+                left: 10px;
+                top: 10px;
+            }
+
+            .sair {
+                right: 10px;
+                top: 10px;
+            }
+
+            .sair a {
+                padding: 8px 12px;
+                font-size: 13px;
+            }
+
+            .topo {
+                padding-top: 70px;
+            }
+
+            .topo h1 {
+                font-size: 1.5rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header class="topo">
+
+        <img src="image/logo-hotel-paraiso.png" class="logo-topo">
+
+        <div class="sair">
+            <a href="index.html">Sair</a>
+        </div>
+
+        <h1>Bem-Vindo ao Hotel Paraíso</h1>
+        <p>Conforto, tranquilidade e uma experiência inesquecível.</p>
+
+    </header>
+
+    <main class="conteudo">
+
+        <div class="container">
+            <section class="destaque">
+
+                <div class="mapa">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3678.6477719164495!2d-41.91497668828492!3d-22.778449333212468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96ffe42a4e183d%3A0x7b2f80946f1a3d82!2zUnVhIEdlcmJlcnQgUMOpcmlzc8OpLCAxMzQxIC0gR2VyaWJhLCBBcm1hw6fDo28gZG9zIELDunppb3MgLSBSSiwgMjg5NTAtMDAw!5e0!3m2!1spt-BR!2sbr!4v1777319556983!5m2!1spt-BR!2sbr"
+                        loading="lazy"></iframe>
+                </div>
+
+                <h2>Fale Conosco</h2>
+                <p>
+                    Rua Gerbert Périssé, 1341 - Geribá, Búzios – RJ.
+                    <br><br>
+                    Telefone: (22) 964545877
+                </p>
+
+            </section>
+        </div>
+
+    </main>
+
+</body>
+
+</html>

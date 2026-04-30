@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reservas - Hotel Paraíso</title>
+</head>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: linear-gradient(135deg, rgb(96,153,179), rgb(28,64,132));
+        color: #333;
+        min-height: 100vh;
+    }
+
+    .container {
+        width: 100%;
+        margin: 0 auto;
+        text-align: center;
+    }
+
+    .topo {
+        position: relative;
+        padding: 20px;
+        text-align: center;
+    }
+ 
+    .logo {
+        width: 130px;
+        display: block;
+        margin: 0 auto;
+    }
+    
+    .sair {
+        position: absolute;
+        right: 20px;
+        top: 20px;
+    }
+
+    .sair a {
+        text-decoration: none;
+        background-color: white;
+        color: #1e3c72;
+        padding: 10px 20px;
+        border-radius: 8px;
+        font-weight: bold;
+        transition: 0.3s;
+    }
+
+    .sair a:hover {
+        background-color: #ffe8be;
+        color: white;
+    }
+
+    .banner {
+        color: white;
+        padding: 30px 20px 40px;
+    }
+
+    .banner h1 {
+        font-size: 2.5rem;
+    }
+
+    .conteudo {
+        padding: 40px 0;
+    }
+
+    .destaque {
+        background-color: #ffe8bf;
+        padding: 35px;
+        border-radius: 12px;
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+        max-width: 900px;
+        margin: auto;
+    }
+
+    h2 {
+        color: #1e3c72;
+        margin-bottom: 20px;
+    }
+
+    form {
+        display:grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        text-align: left;
+    }
+
+    label {
+        font-weight: bold;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        margin-top: 5px;
+    }
+
+    textarea {
+        resize: none;
+        height: 80px;
+    }
+
+    .full {
+        grid-column: span 2;
+    }
+
+    .botoes {
+        grid-column: span 2;
+        display: flex;
+        gap: 15px;
+    }
+
+    button {
+        flex: 1;
+        padding: 12px;
+        border: none;
+        border-radius: 8px;
+        font-weight: bold;
+        cursor: pointer;
+        background-color: rgb(57, 92, 139);
+        color: white;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background-color: #1e3c72;
+    }
+    
+    @media (max-width: 768px) {
+        form {
+            grid-template-columns: 1fr;
+        }
+
+        .full {
+            grid-column: span 1;
+        }
+
+        .botoes {
+            flex-direction: column;
+        }
+
+        .logo {
+            width: 100px;
+        }
+
+        .sair {
+            top: 10px;
+            right: 10px;
+        }
+
+        .sair a {
+            padding: 8px 12px;
+            font-size: 14px;
+        }
+    }
+</style>
+
+<body>
+
+    <header class="topo">
+        
+        <div class="sair">
+            <a href="index.html">Sair</a>
+        </div>
+    
+        <img src="image/logo-hotel-paraiso.png" class="logo">
+
+        <div class="container">
+            <div class="banner">
+                <h1>Faça sua Reserva</h1>
+                <p>Garanta sua estadia no Hotel Paraíso</p>
+            </div>
+        </div>
+
+    </header>
+
+    <main class="conteudo">
+        <div class="container">
+
+            <section class="destaque">
+                <h2>Formulário de Reserva</h2>
+
+                <form id="formReserva">
+
+                    <div>
+                        <label>Nome Completo</label>
+                        <input type="text" required>
+                    </div>
+
+                    <div>
+                        <label>Telefone</label>
+                        <input type="text" id="telefone" required>
+                    </div>
+
+                    <div>
+                        <label>E-mail</label>
+                        <input type="email" required>
+                    </div>
+
+                    <div>
+                        <label>Tipo de Quarto</label>
+                        <select required>
+                            <option>Luxo</option>
+                            <option>Casal</option>
+                            <option>Suíte Master</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Quantidade de Hóspedes</label>
+                        <input type="number" min="1" required>
+                    </div>
+
+                    <div>
+                        <label>Data de Entrada</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div>
+                        <label>Data de Saída</label>
+                        <input type="date" required>
+                    </div>
+
+                    <div>
+                        <label>Forma de Pagamento</label>
+                        <select required>
+                            <option>Cartão</option>
+                            <option>Pix</option>
+                            <option>Dinheiro</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label>Necessidade Especial</label>
+                        <select>
+                            <option>Não</option>
+                            <option>Sim</option>
+                        </select>
+                    </div>
+
+                    <div class="full">
+                        <label>Observações</label>
+                        <textarea></textarea>
+                    </div>
+
+                    <div class="botoes">
+                        <button type="button" onclick="cadastrar()">Reservar</button>
+                        <button type="reset" onclick="limpar()">Limpar</button>
+                    </div>
+
+                </form>
+            </section>
+
+        </div>
+    </main>
+
+    <script>
+        function cadastrar() {
+            alert("Reserva realizada com sucesso!");
+            document.getElementById("formReserva").reset();
+        }
+
+        function limpar() {
+            alert("Campo limpo com sucesso!");
+        }
+
+        document.getElementById('telefone').addEventListener('input', function (e) {
+            let v = e.target.value.replace(/\D/g, '');
+            v = v.replace(/^(\d{2})(\d)/g, '($1) $2');
+            v = v.replace(/(\d{5})(\d)/, '$1-$2');
+            e.target.value = v;
+        });
+    </script>
+
+</body>
+
+</html>
